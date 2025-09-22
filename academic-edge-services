@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic Edge Project Writing Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ffffff;
+      color: #333;
+    }
+    header {
+      background: #002b5c; /* deep blue */
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #f1c40f; /* gold accent */
+    }
+    nav {
+      background: #f1c40f;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #002b5c;
+      font-weight: bold;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #002b5c;
+      margin-bottom: 20px;
+    }
+    .services, .why, .steps, .testimonials, .pricing, .contact {
+      background: #f9f9f9;
+      border-radius: 10px;
+      padding: 30px;
+      margin-bottom: 40px;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    ul li {
+      margin: 10px 0;
+      padding-left: 25px;
+      position: relative;
+    }
+    ul li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: #f1c40f;
+    }
+    .pricing-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+      flex: 1 1 250px;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h3 {
+      color: #002b5c;
+    }
+    .card p {
+      margin: 10px 0;
+    }
+    .contact-info {
+      text-align: center;
+    }
+    .contact-info p {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+    footer {
+      background: #002b5c;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    footer p {
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Academic Edge</h1>
+    <p>Your Shortcut to a Stress-Free Final Year 🎓</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#why">Why Choose Us</a>
+    <a href="#steps">How It Works</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#pricing">Packages</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services" class="services">
+    <h2>We Help With</h2>
+    <ul>
+      <li>Complete Project Writing (Chapters 1–5)</li>
+      <li>Topic Selection & Proposal Drafting</li>
+      <li>Data Analysis (SPSS, Excel, etc.)</li>
+      <li>Plagiarism-Free & Properly Referenced Work</li>
+      <li>Guidance & Corrections till Defense</li>
+    </ul>
+  </section>
+
+  <section id="why" class="why">
+    <h2>Why Choose Us?</h2>
+    <ul>
+      <li>Fast Delivery (2–3 weeks)</li>
+      <li>Affordable & Flexible Payment</li>
+      <li>100% Confidential & Plagiarism-Free</li>
+      <li>Free Project Topics + Research Tips</li>
+    </ul>
+  </section>
+
+  <section id="steps" class="steps">
+    <h2>How It Works</h2>
+    <ul>
+      <li>Step 1: Send your topic or request one</li>
+      <li>Step 2: Pay a small deposit</li>
+      <li>Step 3: Receive draft for review</li>
+      <li>Step 4: Get your final project + free corrections</li>
+    </ul>
+  </section>
+
+  <section id="testimonials" class="testimonials">
+    <h2>What Students Say</h2>
+    <p>"I finished my project 2 weeks early. Very reliable service!" – Final Year Student</p>
+    <p>"Affordable and professional. The corrections support saved me at defense." – Graduate</p>
+    <p>"Best decision I made in my final year. Highly recommend!" – B.Sc Student</p>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <h2>Packages</h2>
+    <div class="pricing-cards">
+      <div class="card">
+        <h3>Basic</h3>
+        <p>Proposal + Chapter 1–3</p>
+        <p><strong>₦XX,XXX</strong></p>
+      </div>
+      <div class="card">
+        <h3>Standard</h3>
+        <p>Full Project (Chapters 1–5)</p>
+        <p><strong>₦XX,XXX</strong></p>
+      </div>
+      <div class="card">
+        <h3>Premium</h3>
+        <p>Full Project + Defense Prep</p>
+        <p><strong>₦XX,XXX</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-info">
+      <p>📞 07045283277 | 07011135400 | 09024262897</p>
+      <p>🌐 <a href="https://academicedge.netlify.app" target="_blank">academicedge.netlify.app</a></p>
+      <p>📩 Email: your-email@example.com</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Academic Edge | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
